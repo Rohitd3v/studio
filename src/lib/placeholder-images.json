@@ -1,3 +1,28 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "logo-techcorp",
+      "description": "TechCorp Logo",
+      "imageUrl": "https://picsum.photos/seed/techcorp/150/50",
+      "imageHint": "company logo"
+    },
+    {
+      "id": "logo-innovateio",
+      "description": "Innovate Inc. Logo",
+      "imageUrl": "https://picsum.photos/seed/innovateio/150/50",
+      "imageHint": "company logo"
+    },
+    {
+      "id": "logo-datainsights",
+      "description": "Data Insights Logo",
+      "imageUrl": "https://picsum.photos/seed/datainsights/150/50",
+      "imageHint": "company logo"
+    },
+    {
+      "id": "logo-globex",
+      "description": "Globex Corporation Logo",
+      "imageUrl": "https://picsum.photos/seed/globex/150/50",
+      "imageHint": "company logo"
+    }
+  ]
 }
