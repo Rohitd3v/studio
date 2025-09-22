@@ -29,6 +29,24 @@
       "description": "Globex Corporation Logo",
       "imageUrl": "https://picsum.photos/seed/globex/150/50",
       "imageHint": "company logo"
+    },
+    {
+      "id": "blog-post-1",
+      "description": "Abstract network connections",
+      "imageUrl": "https://picsum.photos/seed/blog1/600/400",
+      "imageHint": "cloud computing"
+    },
+    {
+      "id": "blog-post-2",
+      "description": "Server room with glowing lights",
+      "imageUrl": "https://picsum.photos/seed/blog2/600/400",
+      "imageHint": "data center"
+    },
+    {
+      "id": "blog-post-3",
+      "description": "Person typing on a laptop with code on screen",
+      "imageUrl": "https://picsum.photos/seed/blog3/600/400",
+      "imageHint": "software development"
     }
   ]
 }

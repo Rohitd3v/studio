@@ -7,6 +7,7 @@ import ProductsSection from '@/components/sections/products-section';
 import TestimonialsSection from '@/components/sections/testimonials-section';
 import HeadlineGenerator from '@/components/sections/headline-generator';
 import CtaSection from '@/components/sections/cta-section';
+import BlogSection from '@/components/sections/blog-section';
 
 export default function Home() {
   return (
@@ -16,6 +17,7 @@ export default function Home() {
         <HeroSection />
         <ProductsSection />
         <TestimonialsSection />
+        <BlogSection />
         <HeadlineGenerator onHeadlineUpdate={() => {}} />
         <CtaSection />
       </main>
