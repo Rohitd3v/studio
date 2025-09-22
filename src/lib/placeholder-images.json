@@ -31,6 +31,30 @@
       "imageHint": "company logo"
     },
     {
+      "id": "logo-quantum",
+      "description": "Quantum Leaps Logo",
+      "imageUrl": "https://picsum.photos/seed/quantum/150/50",
+      "imageHint": "company logo"
+    },
+    {
+      "id": "logo-apex",
+      "description": "Apex Solutions Logo",
+      "imageUrl": "https://picsum.photos/seed/apex/150/50",
+      "imageHint": "company logo"
+    },
+    {
+      "id": "logo-summit",
+      "description": "Summit Financial Logo",
+      "imageUrl": "https://picsum.photos/seed/summit/150/50",
+      "imageHint": "company logo"
+    },
+    {
+      "id": "logo-pioneer",
+      "description": "Pioneer Labs Logo",
+      "imageUrl": "https://picsum.photos/seed/pioneer/150/50",
+      "imageHint": "company logo"
+    },
+    {
       "id": "blog-post-1",
       "description": "Abstract network connections",
       "imageUrl": "https://picsum.photos/seed/blog1/600/400",

@@ -10,6 +10,7 @@ import HeadlineGenerator from '@/components/sections/headline-generator';
 import CtaSection from '@/components/sections/cta-section';
 import BlogSection from '@/components/sections/blog-section';
 import BlogCarouselSection from '@/components/sections/blog-carousel-section';
+import LogoCloudSection from '@/components/sections/logo-cloud-section';
 
 export default function Home() {
   return (
@@ -17,6 +18,7 @@ export default function Home() {
       <Header />
       <main className="flex-grow">
         <HeroSection />
+        <LogoCloudSection />
         <ProductsSection />
         <TeamSection />
         <TestimonialsSection />
