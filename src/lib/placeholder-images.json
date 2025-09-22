@@ -47,6 +47,30 @@
       "description": "Person typing on a laptop with code on screen",
       "imageUrl": "https://picsum.photos/seed/blog3/600/400",
       "imageHint": "software development"
+    },
+    {
+      "id": "team-member-1",
+      "description": "Portrait of a smiling man",
+      "imageUrl": "https://picsum.photos/seed/team1/400/400",
+      "imageHint": "professional man"
+    },
+    {
+      "id": "team-member-2",
+      "description": "Portrait of a smiling woman",
+      "imageUrl": "https://picsum.photos/seed/team2/400/400",
+      "imageHint": "professional woman"
+    },
+    {
+      "id": "team-member-3",
+      "description": "Portrait of a person with glasses",
+      "imageUrl": "https://picsum.photos/seed/team3/400/400",
+      "imageHint": "software engineer"
+    },
+    {
+      "id": "team-member-4",
+      "description": "Portrait of a person in a suit",
+      "imageUrl": "https://picsum.photos/seed/team4/400/400",
+      "imageHint": "business professional"
     }
   ]
 }
