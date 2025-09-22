@@ -1,6 +1,12 @@
 {
   "placeholderImages": [
     {
+      "id": "hero-woman",
+      "description": "Smiling woman holding a laptop",
+      "imageUrl": "https://picsum.photos/seed/hero/500/500",
+      "imageHint": "professional woman"
+    },
+    {
       "id": "logo-techcorp",
       "description": "TechCorp Logo",
       "imageUrl": "https://picsum.photos/seed/techcorp/150/50",
