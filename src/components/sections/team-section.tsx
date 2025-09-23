@@ -8,6 +8,7 @@ import {
 import TeamMemberCard from '@/components/team-member-card';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { teamMembers } from '@/lib/team-data';
+import AnimatedSection from '../animated-section';
 
 export default function TeamSection() {
   const membersWithImages = teamMembers.map((member) => {
@@ -20,7 +21,7 @@ export default function TeamSection() {
   });
 
   return (
-    <section id="team" className="w-full bg-background py-16 md:py-24">
+    <AnimatedSection id="team" className="w-full bg-background">
       <div className="container mx-auto max-w-7xl px-4 md:px-6">
         <div className="mb-12 text-center">
           <h2 className="font-headline text-3xl font-bold tracking-tight text-primary md:text-4xl">
@@ -50,6 +51,6 @@ export default function TeamSection() {
           <CarouselNext className="hidden sm:flex" />
         </Carousel>
       </div>
-    </section>
+    </AnimatedSection>
   );
 }

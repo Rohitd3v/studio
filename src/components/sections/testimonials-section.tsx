@@ -7,6 +7,7 @@ import {
 } from '@/components/ui/carousel';
 import TestimonialCard from '@/components/testimonial-card';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
+import AnimatedSection from '../animated-section';
 
 const testimonials = [
   {
@@ -44,7 +45,7 @@ export default function TestimonialsSection() {
   });
 
   return (
-    <section id="testimonials" className="w-full bg-card py-16 md:py-24">
+    <AnimatedSection id="testimonials" className="w-full bg-card">
       <div className="container mx-auto max-w-5xl px-4 md:px-6">
         <div className="mb-12 text-center">
           <h2 className="font-headline text-3xl font-bold tracking-tight text-primary md:text-4xl">
@@ -74,6 +75,6 @@ export default function TestimonialsSection() {
           <CarouselNext className="hidden sm:flex" />
         </Carousel>
       </div>
-    </section>
+    </AnimatedSection>
   );
 }

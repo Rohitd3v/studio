@@ -8,6 +8,8 @@ import {
   CarouselNext,
   CarouselPrevious,
 } from '@/components/ui/carousel';
+import AnimatedSection from '../animated-section';
+import { MotionDiv } from '../motion';
 
 export default function BlogCarouselSection() {
   const postsWithImages = blogPosts.map((post) => {
@@ -20,15 +22,22 @@ export default function BlogCarouselSection() {
   });
 
   return (
-    <section id="blog-carousel" className="w-full bg-background py-16 md:py-24">
+    <AnimatedSection id="blog-carousel" className="w-full bg-background">
       <div className="container mx-auto max-w-7xl px-4 md:px-6">
         <div className="mb-12 text-center">
-          <h2 className="font-headline text-3xl font-bold tracking-tight text-primary md:text-4xl">
-            From Our Blog
-          </h2>
-          <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-            Stay updated with the latest trends and insights in cloud technology.
-          </p>
+          <MotionDiv
+            initial={{ y: 50, opacity: 0 }}
+            animate={{ y: 0, opacity: 1 }}
+            transition={{ duration: 0.5 }}
+          >
+            <h2 className="font-headline text-3xl font-bold tracking-tight text-primary md:text-4xl">
+              From Our Blog
+            </h2>
+            <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
+              Stay updated with the latest trends and insights in cloud
+              technology.
+            </p>
+          </MotionDiv>
         </div>
         <Carousel
           opts={{
@@ -38,11 +47,20 @@ export default function BlogCarouselSection() {
           className="w-full"
         >
           <CarouselContent>
-            {postsWithImages.map((post) => (
-              <CarouselItem key={post.id} className="md:basis-1/2 lg:basis-1/3">
-                <div className="p-4">
-                  <BlogCard {...post} />
-                </div>
+            {postsWithImages.map((post, index) => (
+              <CarouselItem
+                key={post.id}
+                className="md:basis-1/2 lg:basis-1/3"
+              >
+                <MotionDiv
+                  initial={{ y: 50, opacity: 0 }}
+                  animate={{ y: 0, opacity: 1 }}
+                  transition={{ duration: 0.5, delay: index * 0.1 }}
+                >
+                  <div className="p-4">
+                    <BlogCard {...post} />
+                  </div>
+                </MotionDiv>
               </CarouselItem>
             ))}
           </CarouselContent>
@@ -50,6 +68,6 @@ export default function BlogCarouselSection() {
           <CarouselNext className="hidden sm:flex" />
         </Carousel>
       </div>
-    </section>
+    </AnimatedSection>
   );
 }

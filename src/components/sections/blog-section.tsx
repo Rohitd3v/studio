@@ -5,6 +5,8 @@ import BlogCard from '@/components/blog-card';
 import { createClient } from '@/lib/supabase/client';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import type { Tables } from '@/lib/supabase/types';
+import AnimatedSection from '../animated-section';
+import { MotionDiv } from '../motion';
 
 type BlogPost = Tables<'blogs'>;
 
@@ -56,7 +58,7 @@ export default function BlogSection() {
 
   if (loading) {
     return (
-      <section id="blog" className="w-full bg-background py-16 md:py-24">
+      <AnimatedSection id="blog" className="w-full bg-background">
         <div className="container mx-auto max-w-7xl px-4 md:px-6">
           <div className="mb-12 text-center">
             <h2 className="font-headline text-3xl font-bold tracking-tight text-primary md:text-4xl">
@@ -76,25 +78,38 @@ export default function BlogSection() {
             ))}
           </div>
         </div>
-      </section>
+      </AnimatedSection>
     );
   }
 
   return (
-    <section id="blog" className="w-full bg-background py-16 md:py-24">
+    <AnimatedSection id="blog" className="w-full bg-background">
       <div className="container mx-auto max-w-7xl px-4 md:px-6">
         <div className="mb-12 text-center">
-          <h2 className="font-headline text-3xl font-bold tracking-tight text-primary md:text-4xl">
-            From Our Blog
-          </h2>
-          <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-            Stay updated with the latest trends and insights in cloud technology.
-          </p>
+          <MotionDiv
+            initial={{ y: 50, opacity: 0 }}
+            animate={{ y: 0, opacity: 1 }}
+            transition={{ duration: 0.5 }}
+          >
+            <h2 className="font-headline text-3xl font-bold tracking-tight text-primary md:text-4xl">
+              From Our Blog
+            </h2>
+            <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
+              Stay updated with the latest trends and insights in cloud technology.
+            </p>
+          </MotionDiv>
         </div>
         {postsWithImages.length > 0 ? (
           <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
-            {postsWithImages.map((post) => (
-              <BlogCard key={post.id} {...post} />
+            {postsWithImages.map((post, index) => (
+              <MotionDiv
+                key={post.id}
+                initial={{ y: 50, opacity: 0 }}
+                animate={{ y: 0, opacity: 1 }}
+                transition={{ duration: 0.5, delay: index * 0.1 }}
+              >
+                <BlogCard {...post} />
+              </MotionDiv>
             ))}
           </div>
         ) : (
@@ -103,6 +118,6 @@ export default function BlogSection() {
           </div>
         )}
       </div>
-    </section>
+    </AnimatedSection>
   );
 }

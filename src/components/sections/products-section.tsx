@@ -1,5 +1,6 @@
 import { Server, Database, Shield } from 'lucide-react';
 import ProductCard from '@/components/product-card';
+import AnimatedSection from '../animated-section';
 
 const products = [
   {
@@ -45,7 +46,7 @@ const products = [
 
 export default function ProductsSection() {
   return (
-    <section id="products" className="w-full bg-secondary py-16 md:py-24">
+    <AnimatedSection id="products" className="w-full bg-secondary">
       <div className="container mx-auto max-w-7xl px-4 md:px-6">
         <div className="mb-12 text-center">
           <h2 className="font-headline text-3xl font-bold tracking-tight text-primary md:text-4xl">
@@ -61,6 +62,6 @@ export default function ProductsSection() {
           ))}
         </div>
       </div>
-    </section>
+    </AnimatedSection>
   );
 }
