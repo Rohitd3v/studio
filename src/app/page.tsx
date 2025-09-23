@@ -1,16 +1,15 @@
-'use client';
+"use client";
 
-import Header from '@/components/layout/header';
-import Footer from '@/components/layout/footer';
-import HeroSection from '@/components/sections/hero-section';
-import ProductsSection from '@/components/sections/products-section';
-import TeamSection from '@/components/sections/team-section';
-import TestimonialsSection from '@/components/sections/testimonials-section';
-import HeadlineGenerator from '@/components/sections/headline-generator';
-import CtaSection from '@/components/sections/cta-section';
-import BlogSection from '@/components/sections/blog-section';
-import BlogCarouselSection from '@/components/sections/blog-carousel-section';
-import LogoCloudSection from '@/components/sections/logo-cloud-section';
+import Header from "@/components/layout/header";
+import Footer from "@/components/layout/footer";
+import HeroSection from "@/components/sections/hero-section";
+import ProductsSection from "@/components/sections/products-section";
+import TeamSection from "@/components/sections/team-section";
+import TestimonialsSection from "@/components/sections/testimonials-section";
+import CtaSection from "@/components/sections/cta-section";
+import BlogSection from "@/components/sections/blog-section";
+import BlogCarouselSection from "@/components/sections/blog-carousel-section";
+import LogoCloudSection from "@/components/sections/logo-cloud-section";
 
 export default function Home() {
   return (
@@ -23,7 +22,7 @@ export default function Home() {
         <TeamSection />
         <TestimonialsSection />
         <BlogSection />
-        <HeadlineGenerator onHeadlineUpdate={() => {}} />
+
         <CtaSection />
         <BlogCarouselSection />
       </main>
