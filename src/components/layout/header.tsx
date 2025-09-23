@@ -77,11 +77,11 @@ export default function Header() {
         </Link>
         
         <nav className="hidden md:flex gap-6 text-lg font-medium">
-            <Link href="#" className="text-foreground/70 hover:text-foreground">Home</Link>
-            <Link href="#blog" className="text-foreground/70 hover:text-foreground">Blog</Link>
-            <Link href="#" className="text-foreground/70 hover:text-foreground">About</Link>
-            <Link href="#" className="text-foreground/70 hover:text-foreground">Service</Link>
-            <Link href="#" className="text-foreground/70 hover:text-foreground">Contact</Link>
+            <Link href="/" className="text-foreground/70 hover:text-foreground">Home</Link>
+            <Link href="/#blog" className="text-foreground/70 hover:text-foreground">Blog</Link>
+            <Link href="/" className="text-foreground/70 hover:text-foreground">About</Link>
+            <Link href="/" className="text-foreground/70 hover:text-foreground">Service</Link>
+            <Link href="/" className="text-foreground/70 hover:text-foreground">Contact</Link>
         </nav>
         
         <div className="md:hidden">
@@ -94,11 +94,11 @@ export default function Header() {
                 </SheetTrigger>
                 <SheetContent side="left">
                     <div className="grid gap-6 text-lg font-medium mt-8">
-                        <Link href="#" className="text-foreground/70 hover:text-foreground">Home</Link>
-                        <Link href="#blog" className="text-foreground/70 hover:text-foreground">Blog</Link>
-                        <Link href="#" className="text-foreground/70 hover:text-foreground">About</Link>
-                        <Link href="#" className="text-foreground/70 hover:text-foreground">Service</Link>
-                        <Link href="#" className="text-foreground/70 hover:text-foreground">Contact</Link>
+                        <Link href="/" className="text-foreground/70 hover:text-foreground">Home</Link>
+                        <Link href="/#blog" className="text-foreground/70 hover:text-foreground">Blog</Link>
+                        <Link href="/" className="text-foreground/70 hover:text-foreground">About</Link>
+                        <Link href="/" className="text-foreground/70 hover:text-foreground">Service</Link>
+                        <Link href="/" className="text-foreground/70 hover:text-foreground">Contact</Link>
                         {user && userRole === 'admin' && (
                           <Link href="/admin" className="text-foreground/70 hover:text-foreground">Admin</Link>
                         )}

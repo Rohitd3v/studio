@@ -5,6 +5,7 @@ import { Badge } from '@/components/ui/badge';
 import { ArrowRight } from 'lucide-react';
 
 interface BlogCardProps {
+  id: string;
   title: string;
   category: string;
   date: string;
@@ -13,6 +14,7 @@ interface BlogCardProps {
 }
 
 export default function BlogCard({
+  id,
   title,
   category,
   date,
@@ -41,14 +43,14 @@ export default function BlogCard({
             <span>{date}</span>
           </div>
           <h3 className="mt-4 font-headline text-xl font-semibold leading-snug">
-            <Link href="#" className="hover:text-primary">
+            <Link href={`/blog/${id}`} className="hover:text-primary">
               {title}
             </Link>
           </h3>
         </div>
         <div className="mt-6">
           <Link
-            href="#"
+            href={`/blog/${id}`}
             className="group inline-flex items-center font-semibold text-primary"
           >
             Read More

@@ -22,7 +22,6 @@ export default function Home() {
         <TeamSection />
         <TestimonialsSection />
         <BlogSection />
-
         <CtaSection />
         <BlogCarouselSection />
       </main>
