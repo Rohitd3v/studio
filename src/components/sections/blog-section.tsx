@@ -1,14 +1,14 @@
-'use client'
+"use client";
 
-import { useEffect, useState } from 'react';
-import BlogCard from '@/components/blog-card';
-import { createClient } from '@/lib/supabase/client';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
-import type { Tables } from '@/lib/supabase/types';
-import AnimatedSection from '../animated-section';
-import { MotionDiv } from '../motion';
+import { useEffect, useState } from "react";
+import BlogCard from "@/components/blog-card";
+import { createClient } from "@/lib/supabase/client";
+import { PlaceHolderImages } from "@/lib/placeholder-images";
+import type { Tables } from "@/lib/supabase/types";
+import AnimatedSection from "../animated-section";
+import { MotionDiv } from "../motion";
 
-type BlogPost = Tables<'blogs'>;
+type BlogPost = Tables<"blogs">;
 
 export default function BlogSection() {
   const [posts, setPosts] = useState<BlogPost[]>([]);
@@ -19,18 +19,18 @@ export default function BlogSection() {
     const fetchPosts = async () => {
       try {
         const { data, error } = await supabase
-          .from('blogs')
-          .select('*')
-          .order('created_at', { ascending: false })
+          .from("blogs")
+          .select("*")
+          .order("created_at", { ascending: false })
           .limit(6);
 
         if (error) {
-          console.error('Error fetching posts:', error);
+          console.error("Error fetching posts:", error);
         } else {
           setPosts(data || []);
         }
       } catch (err) {
-        console.error('Error:', err);
+        console.error("Error:", err);
       } finally {
         setLoading(false);
       }
@@ -44,15 +44,15 @@ export default function BlogSection() {
     return {
       id: post.id,
       title: post.title,
-      category: 'Cloud Computing', // Default category
-      date: new Date(post.created_at || '').toLocaleDateString('en-US', {
-        year: 'numeric',
-        month: 'long',
-        day: 'numeric'
+      category: "Cloud Computing", // Default category
+      date: new Date(post.created_at || "").toLocaleDateString("en-US", {
+        year: "numeric",
+        month: "long",
+        day: "numeric",
       }),
-      imageId: image?.id || 'blog-post-1',
-      imageUrl: image?.imageUrl || '',
-      imageHint: image?.imageHint || '',
+      imageId: image?.id || "blog-post-1",
+      imageUrl: image?.imageUrl || "",
+      imageHint: image?.imageHint || "",
     };
   });
 
@@ -65,7 +65,8 @@ export default function BlogSection() {
               From Our Blog
             </h2>
             <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-              Stay updated with the latest trends and insights in cloud technology.
+              Stay updated with the latest trends and insights in cloud
+              technology.
             </p>
           </div>
           <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
@@ -95,7 +96,8 @@ export default function BlogSection() {
               From Our Blog
             </h2>
             <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-              Stay updated with the latest trends and insights in cloud technology.
+              Stay updated with the latest trends and insights in cloud
+              technology.
             </p>
           </MotionDiv>
         </div>
@@ -114,7 +116,9 @@ export default function BlogSection() {
           </div>
         ) : (
           <div className="text-center py-12">
-            <p className="text-muted-foreground">No blog posts available at the moment.</p>
+            <p className="text-muted-foreground">
+              No blog posts available at the moment.
+            </p>
           </div>
         )}
       </div>

@@ -13,7 +13,7 @@ import LogoCloudSection from "@/components/sections/logo-cloud-section";
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen flex-col bg-background">
+    <div className="flex min-h-screen flex-col bg-background overflow-x-hidden">
       <Header />
       <main className="flex-grow">
         <HeroSection />
